@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storage Dashboard - App-name</title>
+    <link rel="stylesheet" href="storage-dashboard.css">
+</head>
+<body>
+    <div id="dashboard-container">
+        <h1>Storage Dashboard</h1>
+        <p>Welcome, <span id="username-display">Storage</span>!</p>
+
+        <div id="options">
+            <button onclick="showMenu()">Menu</button>
+            <button onclick="showLogDelivery()">Log New Delivery</button>
+        </div>
+
+        <!-- Menu -->
+        <div id="menu-section" class="hidden">
+            <h2>Menu</h2>
+            <p>Coming soon...</p>
+        </div>
+
+        <!-- Log new delivery -->
+        <div id="log-delivery-section" class="hidden">
+            <h2>Log New Delivery</h2>
+
+            <label for="batchId">Batch ID</label>
+            <input type="text" id="batchId" placeholder="Enter batch ID">
+
+            <label for="weight">Weight (kg)</label>
+            <input type="number" id="weight" placeholder="Enter weight">
+
+            <label for="expiryDate">Expiry Date</label>
+            <input type="date" id="expiryDate">
+
+            <button onclick="submitDelivery()">Submit</button>
+            <div id="deliveryResult" class="hidden"></div>
+        </div>
+    </div>
+
+    <script src="storage-dashboard.js"></script>
+</body>
+</html>

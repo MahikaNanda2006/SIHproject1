@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - App-name</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+    <div id="signup-container">
+        <!-- Step 1: Aadhar/Ration Card -->
+        <div class="signup-step" id="step-1">
+            <h2>Step 1: Identity</h2>
+            <label for="idNumber">Aadhar or Ration Card Number</label>
+            <input type="text" id="idNumber" placeholder="Enter your number">
+            <button onclick="nextStep(1)">Next</button>
+        </div>
+
+        <!-- Step 2: Verify Name/Location -->
+        <div class="signup-step hidden" id="step-2">
+            <h2>Step 2: Verify Details</h2>
+            <p>Name: <span id="userName">[Name]</span></p>
+            <p>Location: <span id="userLocation">[Location]</span></p>
+            <p>Please verify that this information is correct.</p>
+            <button onclick="nextStep(2)">Next</button>
+        </div>
+
+        <!-- Step 3: Position and Username -->
+        <div class="signup-step hidden" id="step-3">
+            <h2>Step 3: Position</h2>
+            <label for="position">Select your position in the system</label>
+            <select id="position">
+                <option value="">-- Select Position --</option>
+                <option value="farmer">Farmer</option>
+                <option value="collector">Collector</option>
+                <option value="processing01">Processing01</option>
+                <option value="processing02">Processing02</option>
+                <option value="packaging">Packaging</option>
+                <option value="storage">Storage</option>
+            </select>
+            <p>Your username will be assigned automatically.</p>
+            <p>Assigned Username: <span id="assignedUsername">[Username]</span></p>
+            <button onclick="nextStep(3)">Next</button>
+        </div>
+
+        <!-- Step 4: Set Password -->
+        <div class="signup-step hidden" id="step-4">
+            <h2>Step 4: Set Password</h2>
+            <label for="password1">Password</label>
+            <input type="password" id="password1" placeholder="Enter password">
+            <label for="password2">Confirm Password</label>
+            <input type="password" id="password2" placeholder="Confirm password">
+            <button onclick="submitSignup()">Submit</button>
+        </div>
+
+        <!-- Success -->
+        <div class="signup-step hidden" id="step-5">
+            <h2>Signup Complete!</h2>
+            <p>Your account has been created successfully ✅</p>
+            <a href="index.html"><button>Go to Sign In</button></a>
+        </div>
+    </div>
+
+    <script src="signup.js"></script>
+</body>
+</html>

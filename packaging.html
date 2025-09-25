@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packaging Dashboard - App-name</title>
+    <link rel="stylesheet" href="packaging.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <div id="dashboard-container">
+        <h1>Packaging Dashboard</h1>
+        <p>Welcome, <span id="username-display">Packaging</span>!</p>
+
+        <div id="options">
+            <button onclick="showMenu()">Menu</button>
+            <button onclick="showPackageForm()">Create Package</button>
+        </div>
+
+        <!-- Menu -->
+        <div id="menu-section" class="hidden">
+            <h2>Menu</h2>
+            <p>Coming soon...</p>
+        </div>
+
+        <!-- Package form -->
+        <div id="package-section" class="hidden">
+            <h2>Master Package Details</h2>
+            <label for="masterId">Master Package ID</label>
+            <input type="text" id="masterId" placeholder="Enter master package ID">
+
+            <label for="childReport">Child Package Report (PDF)</label>
+            <input type="file" id="childReport" accept="application/pdf">
+
+            <button onclick="submitPackage()">Submit Package</button>
+            <div id="packageResult" class="hidden"></div>
+            <div id="generatedQR" class="mt-2"></div>
+        </div>
+    </div>
+
+    <script src="packaging.js"></script>
+</body>
+</html>

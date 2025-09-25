@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verification - App-name</title>
+    <link rel="stylesheet" href="verification.css">
+</head>
+<body>
+    <div id="verification-container">
+        <h2>Certificate Verification</h2>
+        <p>Welcome, <span id="username-display">User</span></p>
+
+        <label for="certId">Certificate of Authenticity ID</label>
+        <input type="text" id="certId" placeholder="Enter your certificate ID">
+
+        <label for="certPhoto">Upload Certificate Photo</label>
+        <input type="file" id="certPhoto" accept="image/*" capture="environment">
+
+        <button onclick="submitVerification()">Submit</button>
+
+        <div id="result" class="hidden"></div>
+    </div>
+<script>src = "verification.js"</script>
+</body>
+</html>

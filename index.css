@@ -1,0 +1,102 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #1b3b2b, #386641); /* dark forest green to lighter green */
+    color: #f0f0f0;
+    overflow: hidden;
+}
+
+/* Splash Screen */
+#splash-screen {
+    text-align: center;
+    width: 300px;
+    padding: 40px;
+    border-radius: 20px;
+    background-color: rgba(92, 60, 30, 0.85); /* semi-transparent brown */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+#splash-screen h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: #d9b382; /* earthy light brown/gold */
+}
+
+#splash-screen p {
+    font-size: 1.2em;
+    color: #c4d6a0; /* soft moss green */
+}
+
+/* Sign In Page */
+#sign-in-page {
+    background-color: rgba(92, 60, 30, 0.85); /* semi-transparent earthy brown card */
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+    width: 320px;
+    text-align: center;
+    backdrop-filter: blur(5px); /* subtle glassy effect */
+}
+
+#sign-in-page h2 {
+    color: #d9b382; /* earthy gold heading */
+    margin-bottom: 25px;
+}
+
+#sign-in-page label {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+    color: #c4d6a0; /* moss green for labels */
+    font-weight: bold;
+}
+
+#sign-in-page input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #a3d9a5;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 240, 0.8); /* soft cream with transparency */
+    color: #2e4a36; /* dark text */
+}
+
+#sign-in-page button {
+    width: 100%;
+    padding: 12px;
+    background-color: #7aa374; /* muted green button */
+    border: none;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+#sign-in-page button:hover {
+    background-color: #556b46; /* darker green on hover */
+}
+
+.signup-text {
+    margin-top: 15px;
+}
+
+.signup-text a {
+    color: #c4d6a0;
+    text-decoration: none;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}

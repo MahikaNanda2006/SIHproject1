@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collector Dashboard - App-name</title>
+    <link rel="stylesheet" href="collector-dashboard.css">
+</head>
+<body>
+    <div id="dashboard-container">
+        <h1>Collector Dashboard</h1>
+        <p>Welcome, <span id="username-display">Collector</span>!</p>
+
+        <div id="options">
+            <button onclick="showMenu()">Menu</button>
+            <button onclick="showLogDelivery()">Log New Delivery</button>
+        </div>
+
+        <!-- Menu placeholder -->
+        <div id="menu-section" class="hidden">
+            <h2>Menu</h2>
+            <p>Coming soon...</p>
+        </div>
+
+        <!-- Log new delivery form -->
+        <div id="log-delivery-section" class="hidden">
+            <h2>Log New Delivery</h2>
+            <label for="cropName">Crop Name</label>
+            <input type="text" id="cropName" placeholder="Enter crop name">
+
+            <label for="cropWeight">Weight (kg)</label>
+            <input type="number" id="cropWeight" placeholder="Enter weight">
+
+            <label for="cropPhoto">Upload Crop Photo</label>
+            <input type="file" id="cropPhoto" accept="image/*" capture="environment">
+
+            <label for="geotag">Geotag</label>
+            <input type="text" id="geotag" value="Lat: 12.9716, Long: 77.5946" readonly>
+
+            <button onclick="submitDelivery()">Submit</button>
+            <div id="deliveryResult" class="hidden"></div>
+        </div>
+    </div>
+
+    <script src="collector-dashboard.js"></script>
+</body>
+</html>

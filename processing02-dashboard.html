@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Processing01 Dashboard - App-name</title>
+    <link rel="stylesheet" href="processing01-dashboard.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <div id="dashboard-container">
+        <h1>processing02 Dashboard</h1>
+        <p>Welcome, <span id="username-display">processing02</span>!</p>
+
+        <div id="options">
+            <button onclick="showMenu()">Menu</button>
+            <button onclick="showStep1()">Receive Delivery</button>
+            <button onclick="showStep2()">Process Delivery</button>
+        </div>
+
+        <!-- Menu -->
+        <div id="menu-section" class="hidden">
+            <h2>Menu</h2>
+            <p>Coming soon...</p>
+        </div>
+
+        <!-- Step 1: Receive Delivery -->
+        <div id="step1-section" class="hidden">
+            <h2>Step 1: Receive Delivery</h2>
+            <label for="qrInput">Scan QR Code / Enter ID</label>
+            <input type="text" id="qrInput" placeholder="Enter QR code ID">
+
+            <label for="batchId">Batch ID</label>
+            <input type="text" id="batchId" placeholder="Enter batch ID">
+
+            <label for="weightStep1">Weight (kg)</label>
+            <input type="number" id="weightStep1" placeholder="Enter weight">
+
+            <label for="receivedTime">Timestamp</label>
+            <input type="datetime-local" id="receivedTime">
+
+            <button onclick="submitStep1()">Submit Step 1</button>
+            <div id="step1Result" class="hidden"></div>
+            <div id="generatedQR" class="mt-2"></div>
+        </div>
+
+        <!-- Step 2: Processing -->
+        <div id="step2-section" class="hidden">
+            <h2>Step 2: Process Delivery</h2>
+            <label for="weightStep2">Final Weight (kg)</label>
+            <input type="number" id="weightStep2" placeholder="Enter final weight">
+
+            <label for="processReport">Upload Process Report (PDF)</label>
+            <input type="file" id="processReport" accept="application/pdf">
+
+            <label for="processTime">Processing Timestamp</label>
+            <input type="datetime-local" id="processTime">
+
+            <button onclick="submitStep2()">Submit Step 2</button>
+            <div id="step2Result" class="hidden"></div>
+            <div id="generatedQR2" class="mt-2"></div>
+        </div>
+    </div>
+
+    <script src="processing01-dashboard.js"></script>
+</body>
+</html>
